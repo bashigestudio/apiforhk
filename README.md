@@ -6,7 +6,7 @@
 
 ## 開源 AI 編程工具 OpenCode 接駁 GPT 6.3 Astra、Claude Opus 5.6 API
 
-如果你平時有寫 Code 習慣，非常推薦試下 **OpenCode**。相比之下，點解唔直接用 Claude Code 或者 Codex？因為 OpenCode 係免費開源嘅 AI 編程工具，近期更新得相當頻密，順手程度同功能已經拍得住甚至超越同類工具。
+如果你平時有寫 Code 習慣，非常推薦試下 [OpenCode](https://opencode.ai/)。相比之下，點解唔直接用 Claude Code 或者 Codex？因為 OpenCode 係免費開源嘅 AI 編程工具，近期更新得相當頻密，順手程度同功能已經拍得住甚至超越同類工具。
 
 最吸引嘅地方在於「高自由度」：OpenCode 本身已經內置十幾款免費模型可以任用。雖然免費版有 Token 額度限制，但對於一般小型專案嚟講，每日嘅額度其實好夠使。更重要嘅係，除咗自家服務，OpenCode 仲支援過百間大模型供應商，你可以隨時透過 API Key 接駁自己鍾意嘅聚合平台。
 
