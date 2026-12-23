@@ -10,11 +10,11 @@
 
 最吸引嘅地方在於「高自由度」：OpenCode 本身已經內置十幾款免費模型可以任用。雖然免費版有 Token 額度限制，但對於一般小型專案嚟講，每日嘅額度其實好夠使。更重要嘅係，除咗自家服務，OpenCode 仲支援過百間大模型供應商，你可以隨時透過 API Key 接駁自己鍾意嘅聚合平台。
 
-我個人比較推薦**[來自新加坡嘅 WaveSpeed AI 大模型聚合平台](https://wavespeed.ai/?ref=hk)**。呢個綜合平台雲集咗多款熱門大語言模型（包括 GPT 6.3 Astra、Claude Opus 5.6 等系列），亦有齊語音及影片生成模型（如 GPT Image、MiniMax H3、Seedream 等）。而且 WaveSpeed AI 已經直接內置喺 OpenCode 嘅供應商清單入面，設定起上嚟非常簡單。
+我個人比較推薦 **[來自新加坡嘅 WaveSpeed AI 大模型聚合平台](https://wavespeed.ai/?ref=hk)**。呢個綜合平台雲集咗多款熱門大語言模型（包括 GPT 6.3 Astra、Claude Opus 5.6 等系列），亦有齊語音及影片生成模型（如 GPT Image、MiniMax H3、Seedream 等）。而且 WaveSpeed AI 已經直接內置喺 OpenCode 嘅供應商清單入面，設定起上嚟非常簡單。
 
 ![](./opencode-wavespeed.jpg)
 
-首先，[前往 WaveSpeed AI 官網註冊帳戶並 Top up（充值）](https://wavespeed.ai/?ref=hk)，最低金額只需 5 美元。完成後去到「API 金鑰（API Key）」頁面，建立一組新嘅 Key。
+首先，**[前往 WaveSpeed AI 官網註冊帳戶並 Top up（充值）](https://wavespeed.ai/?ref=hk)**，最低金額只需 5 美元。完成後去到「API 金鑰（API Key）」頁面，建立一組新嘅 Key。
 
 ![](./opencode-wavespeed2.jpg)
 
