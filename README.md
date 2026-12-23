@@ -1,23 +1,23 @@
-# 香港用户如何使用最新的GPT 6.3 Astra和Claude Opus 5.6大模型？我来告诉你！
+# 香港用戶如何使用最新的 GPT 6.3 Astra 與 Claude Opus 5.6 大模型？我來告訴你！
 
-## 香港用户在使用美国OpenAI ChatGPT和Anthropic Claude模型时遇到的痛点
+## 香港用戶使用美國 OpenAI ChatGPT 及 Anthropic Claude 模型時遇到的痛點
 
-香港与中国大陆一样属于OpenAI和Anthropic“不受支持的地区”，所以，香港用户在使用这两家公司的大模型时会遇到困难，有些用户可能会借助VPN来使用Codex或者Claude Code，但这毕竟有些不便，在我看来使用第三国中转聚合平台是最佳选择。
+香港與中國內地一樣，同屬 OpenAI 及 Anthropic 的「不受支援地區」，因此香港用戶在使用這兩家公司的大模型時會遇到困難。部分用戶或會借助 VPN 使用 Codex 或 Claude Code，但這始終有點不便；我認為使用第三國的中轉聚合平台是最佳選擇。
 
-## 开源AI编程工具OpenCode搭配GPT 6.3 Astra、Claude Opus 5.6大模型API是最佳方案！
+## 開源 AI 編程工具 OpenCode 配搭 GPT 6.3 Astra、Claude Opus 5.6 大模型 API 是最佳方案！
 
-如果你的业务场景是编程，那么我强烈推荐你使用OpenCode，为什么不选择Claude Code或者Codex呢？OpenCode是一款免费开源的AI编程工具，最近一直在频繁更新，好用程度已经超过Clauide Code和Codex。最关键的是“自由”，OpenCode有十几款免费模型可以随意使用，当然是有Token额度限制的，不过如果你的项目不是很大，免费的额度每天也足够使用。关键的是OpenCode集成了包含自家API服务外的上百家大模型API提供商，你可以通过Api Key对接任意你喜欢的大模型聚合平台。
+如果你日常工作涉及編程，我強烈推薦你使用 OpenCode。為何不選擇 Claude Code 或 Codex 呢？OpenCode 是免費開源的 AI 編程工具，近期更新頻繁，好用程度已超越 Claude Code 和 Codex。最關鍵的是「自由」：OpenCode 提供十多款免費模型，可以隨意使用；當然，免費模型設有 Token 額度限制，不過如果你的項目規模不大，每日的免費額度一般也足夠使用。更重要的是，OpenCode 除了自家的 API 服務外，還整合了上百家大模型 API 供應商，你可以透過 API Key 連接任何你喜歡的大模型聚合平台。
 
-我这里推荐使用的是**[来自新加披的WaveSpeed AI大模型聚合中转平台](https://wavespeed.ai/?ref=hk)**，这是一家包含有热门大语言模型例如GPT 6.3 Astra、Claude Opus 5.6等系列以及音视频生成模型例如GPT Image、MiniMax H3、Seedream等在内的综合性聚合平台。这家大模型聚合平台同样被内置在了OpenCode供应商列表中，从OpenCode对接WaveSpeed AI极其简单。
+我個人推薦使用**[來自新加坡的 WaveSpeed AI 大模型聚合中轉平台](https://wavespeed.ai/?ref=hk)**。這是一個綜合性聚合平台，匯聚多款熱門大語言模型（如 GPT 6.3 Astra、Claude Opus 5.6 等系列），以及音訊及影片生成模型（如 GPT Image、MiniMax H3、Seedream 等）。這家大模型聚合平台亦已內置於 OpenCode 的供應商列表之中，在 OpenCode 中連接 WaveSpeed AI 非常簡單。
 
-![](https://notefiles.bashige.com/note/040bad59-de68-4f79-a107-181c1f880f8d.jpg)
+![](./opencode-wavespeed.jpg)
 
-首先[登陆WaveSpeed AI官网注册账号并充值](https://wavespeed.ai/?ref=hk)，最低起充5美元。然后进入API密钥页面创建一个API Key。
+首先[登入 WaveSpeed AI 官網註冊帳戶並增值](https://wavespeed.ai/?ref=hk)，最低增值金額為 5 美元。然後前往「API 金鑰」頁面，建立一個 API Key。
 
-![](https://notefiles.bashige.com/note/a72b5cf0-2a44-4c91-9c47-1e159c4b5484.jpg)
+![](./opencode-wavespeed2.jpg)
 
-然后打开OpenCode设置页面的“提供商”页面，点击“查看更多提供商”，搜索找到wavespeed，把创建好的API Key填入即可，这样就完成了OpenCode与WaveSpeed AI的API对接，在聊天窗口下方就可以选择由wavespeed供应的GPT 6.3 Astra和Claude Opus 5.6模型了。
+接著開啟 OpenCode 的設定頁面，前往「供應商」頁面，點擊「查看更多供應商」，搜尋並找到 wavespeed，填入剛才建立的 API Key 即可。這樣便完成 OpenCode 與 WaveSpeed AI 的 API 連接；在聊天視窗下方就可以選擇由 WaveSpeed 提供的 GPT 6.3 Astra 及 Claude Opus 5.6 模型。
 
-![](https://notefiles.bashige.com/note/4e22ca68-131c-4e4b-a981-fbe352bc2d86.jpg)
+![](./opencode-wavespeed3.jpg)
 
-![](https://notefiles.bashige.com/note/8e7a0c14-d17b-4f97-bfde-e591e1986912.jpg)
+![](./opencode-wavespeed4.jpg)
